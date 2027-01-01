@@ -1,0 +1,10 @@
+{
+  "name": "taichung-sun-laundry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "台中曬衣日照預報：建物遮蔭 + CWA 天氣 + 曬乾時間",
+  "main": "server/index.js",
+  "scripts": { "start": "node server/index.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@seald-io/nedb": "^4.0.4", "express": "^4.21.0" }
+}
